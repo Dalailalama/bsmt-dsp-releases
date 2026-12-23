@@ -1,7 +1,7 @@
 {
   "product": "BSMT.DSP",
   "vendor": "DR.DAWGOG",
-  "tagline": "27 free plugins built in the basement. VST3 + standalone, Windows 64-bit.",
+  "tagline": "34 free plugins built in the basement. VST3 + standalone, Windows 64-bit.",
   "plugins": [
     {
       "num": "01", "slug": "bonesaw", "name": "BONESAW", "type": "12-band M/S parametric EQ",
@@ -11,7 +11,7 @@
     {
       "num": "02", "slug": "basement", "name": "BASEMENT", "type": "character reverb",
       "image": "bsmt-02-basement.jpg",
-      "description": "Procedurally generated impulse spaces, from closet to cathedral, aged by a single DUST dial that adds wow, crackle and bit-rot. Pre-delay locks to beat divisions and decay to bars, so the tail always dies exactly on the phrase. Built-in ducking keeps the vocal in front."
+      "description": "Procedurally generated impulse spaces, from closet to cathedral. Pre-delay locks to beat divisions and decay to bars, so the tail always dies exactly on the phrase. Built-in ducking keeps the vocal in front."
     },
     {
       "num": "03", "slug": "knuckle", "name": "KNUCKLE", "type": "compressor",
@@ -31,7 +31,7 @@
     {
       "num": "06", "slug": "stairwell", "name": "STAIRWELL", "type": "tape delay",
       "image": "bsmt-06-stairwell.jpg",
-      "description": "A delay that behaves like a machine, not an equation: time changes glide tape-style, repeats darken and saturate cumulatively, DUST adds wow, flutter and crackle to the loop. True ping-pong alternates hard left-right even on mono sources, with a SEP width control. Tempo sync, ducking, self-oscillation past 100%."
+      "description": "A delay that behaves like a machine, not an equation: time changes glide tape-style, repeats darken and saturate cumulatively. True ping-pong alternates hard left-right even on mono sources, with a SEP width control. Tempo sync, ducking, self-oscillation past 100%."
     },
     {
       "num": "07", "slug": "piston", "name": "PISTON", "type": "transient shaper",
@@ -41,7 +41,7 @@
     {
       "num": "08", "slug": "lockjaw", "name": "LOCKJAW", "type": "hard-tune vocal effect",
       "image": "bsmt-08-lockjaw.jpg",
-      "description": "The jaw locks onto pitch: pick KEY and SCALE, set RETUNE to zero for full robot or ease it up for natural glide between notes. Formant-preserving engine means no chipmunk at any setting. The pitch lane shows your raw voice in rust and the locked note in blood."
+      "description": "The jaw locks onto pitch: pick KEY and SCALE, or let FIND KEY listen for them, and switch single notes on the keyboard. RETUNE at zero is full robot; ease it up and vibrato and slides survive. CLASSIC tone for the old-school sound, CLEAN keeps the formants in place. The pitch lane shows your raw voice in rust and the locked note in blood."
     },
     {
       "num": "09", "slug": "xerox", "name": "XEROX", "type": "vocal doubler",
@@ -71,7 +71,7 @@
     {
       "num": "14", "slug": "bedrock", "name": "BEDROCK", "type": "808 / sub enhancer",
       "image": "bsmt-14-bedrock.jpg",
-      "description": "Generates the 2nd and 3rd harmonics of your sub, tracked to the 808's own envelope, so bass reads on phone speakers and earbuds that can't reproduce the fundamental. TIGHT cleans mud below the focus note, mono-below keeps the low end club-safe. Louder-sounding bass without being louder."
+      "description": "Adds the overtones that let an 808 read on phone speakers and earbuds. FOLLOW moves with every note of the bass line, and the low-end display shows where it peaks: note, Hz and dB. EVEN makes every note equally loud, SLIDE brings out the slides, BLOOM grows with the tail, LADDER sets each overtone by hand, and TUNE pulls the 808 into your key. Louder-sounding bass without being louder."
     },
     {
       "num": "15", "slug": "slingshot", "name": "SLINGSHOT", "type": "ad-lib throw FX",
@@ -101,7 +101,7 @@
     {
       "num": "20", "slug": "seance", "name": "SEANCE", "type": "chorus / ensemble",
       "image": "bsmt-20-seance.jpg",
-      "description": "Two to six detuned voices orbiting the stereo field, with DUST adding the slow irregular drift of dying hardware. Lush on pads, thick on guitars, ghostly on vocals. Watch the voices circle the table on the display."
+      "description": "Two to six detuned voices orbiting the stereo field. Lush on pads, thick on guitars, ghostly on vocals. Watch the voices circle the table on the display."
     },
     {
       "num": "21", "slug": "attic", "name": "ATTIC", "type": "lo-fi texture box",
@@ -137,6 +137,41 @@
       "num": "27", "slug": "mouthpiece", "name": "MOUTHPIECE", "type": "one-knob vocal strip",
       "image": "bsmt-27-mouthpiece.jpg",
       "description": "A full vocal chain — gate, KNUCKLE's compressor core, de-esser, tone and air, saturation — driven by one MOUTH knob. Five small trims bias each stage when you want a say. Record, turn the knob until it sounds mixed, keep rapping."
+    },
+    {
+      "num": "28", "slug": "sludge", "name": "SLUDGE", "type": "phase smear for 808s and kicks",
+      "image": "bsmt-28-sludge.jpg",
+      "description": "Unrolls the click of a kick, 808 or snare into a short falling sweep in front of the body, so the hit sounds longer and heavier. No distortion and no change in tone balance: only the timing of the frequencies moves. FOLLOW tunes the fall to the note of the 808, and the display shows the hit before and after."
+    },
+    {
+      "num": "29", "slug": "exit-sign", "name": "EXIT SIGN", "type": "one-knob transition FX",
+      "image": "bsmt-29-exit-sign.jpg",
+      "description": "One EXIT knob moves filter, drive, width, echo, reverb and level together into the drop, and keeps the loudness even on the way. AUTO moves it for you over 1, 2, 4 or 8 bars, locked to the song, and is clean again right on the bar. TAILS ring on or cut dead. At zero your sound passes through untouched."
+    },
+    {
+      "num": "30", "slug": "shrapnel", "name": "SHRAPNEL", "type": "granular effect",
+      "image": "bsmt-30-shrapnel.jpg",
+      "description": "Breaks any sound into small pieces and throws them around in time, pitch and stereo. Drag one point on the SIZE / WILD pad and watch the real pieces fly. Pitch jumps snap to your KEY and SCALE, even over chords, and TAKE makes the same bar sound the same every time, in the export too. MIX keeps the level steady."
+    },
+    {
+      "num": "31", "slug": "inspector", "name": "INSPECTOR", "type": "automatic EQ",
+      "image": "bsmt-31-inspector.jpg",
+      "description": "An EQ that listens all the time. CUT pulls down what is too much, LIFT brings up what is hidden, and SPEED decides how fast it reacts. Pick a target, VOCAL, BEAT, 808 or MASTER, and limit the range it may touch. Zero latency, loudness matched, and DELTA plays only what it changes."
+    },
+    {
+      "num": "32", "slug": "loose-marbles", "name": "LOOSE MARBLES", "type": "bouncing-ball delay",
+      "image": "bsmt-32-loose-marbles.jpg",
+      "description": "Echoes that fall like real marbles: every bounce is worked out from gravity, floor and material, and gets faster and quieter as the marble settles. Drop up to eight marbles, on concrete, wood, metal or glass. LAND puts the last bounce on the beat, STAIRS steps every echo to the next note of your key, and DUCK keeps the dry sound in front."
+    },
+    {
+      "num": "33", "slug": "ransom-note", "name": "RANSOM NOTE", "type": "slice effects",
+      "image": "bsmt-33-ransom-note.jpg",
+      "description": "Cuts the beat into pieces like letters from a magazine, and every piece gets its own effect: reverse, loop, pitch, tape stop, scratch, gate, crush and more, fourteen in all. Write up to eight notes of one, two or four bars, switch them by MIDI or automation, or press RIP IT UP for a new pattern. 808 SAFE leaves your low end alone."
+    },
+    {
+      "num": "34", "slug": "inside-voice", "name": "INSIDE VOICE", "type": "word-by-word vocal rider",
+      "image": "bsmt-34-inside-voice.jpg",
+      "description": "A vocal rider that levels every single word, not just whole lines. Play the song once and it knows the vocal; from then on shouts come down and quiet words come up. S and T sounds have their own control, breaths stay where they are, and SHOUT takes the harshness off a yell. Not happy with one word? Drag it up or down by hand."
     }
   ]
 }
